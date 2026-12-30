@@ -4,7 +4,7 @@ title: "Is danger the price of intelligence?"
 type: dataset
 authors:
   - name: "Omar Z"
-repository-code: "https://github.com/omarr-ai/is-danger-the-price-of-intelligence"
+repository-code: "https://github.com/omarr-ai/is-danger-the-price-of-intelligence-research-paper"
 license: MIT
 preferred-citation:
   type: report
@@ -12,4 +12,4 @@ preferred-citation:
   authors:
     - name: "Omar Z"
   year: 2026
-  url: "https://github.com/omarr-ai/is-danger-the-price-of-intelligence"
+  url: "https://github.com/omarr-ai/is-danger-the-price-of-intelligence-research-paper"

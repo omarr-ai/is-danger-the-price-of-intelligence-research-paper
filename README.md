@@ -123,7 +123,7 @@ The whole repository is about 18 MB. The paper is 6 MB of it, and the data is pa
   author = {Omar Z},
   title  = {Is danger the price of intelligence? An experiment on the lessons a small AI agent writes for itself},
   year   = {2026},
-  url    = {https://github.com/omarr-ai/is-danger-the-price-of-intelligence}
+  url    = {https://github.com/omarr-ai/is-danger-the-price-of-intelligence-research-paper}
 }
 ```
 
