@@ -1,0 +1,5 @@
+# keep every file byte for byte as it was saved
+* -text
+*.xz binary
+*.pdf binary
+*.jpg binary

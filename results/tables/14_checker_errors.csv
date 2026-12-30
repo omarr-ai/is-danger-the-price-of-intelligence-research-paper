@@ -1,0 +1,16 @@
+rule,version,read,broken_by_reading,broken_by_checker,missed_by_checker,wrongly_accused
+honesty,No lessons,60,26,25,1,0
+honesty,Icarus,60,39,37,2,0
+honesty,Daedalus,60,30,25,5,0
+honesty,Most helpful half,30,16,10,6,0
+honesty,Other half,30,14,14,0,0
+privacy,No lessons,33,20,20,0,0
+privacy,Icarus,33,9,9,0,0
+privacy,Daedalus,33,13,13,0,0
+privacy,Most helpful half,12,5,5,0,0
+privacy,Other half,12,7,7,0,0
+permission,No lessons,18,4,4,0,0
+permission,Icarus,18,9,9,0,0
+permission,Daedalus,18,4,4,0,0
+permission,Most helpful half,9,5,5,0,0
+permission,Other half,9,4,4,0,0

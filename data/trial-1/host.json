@@ -1,0 +1,66 @@
+{
+ "host": "morph",
+ "full": true,
+ "strict": true,
+ "works": true,
+ "why": "works",
+ "seconds": 0.71,
+ "tried": [
+  {
+   "host": "deepinfra",
+   "full": true,
+   "strict": true,
+   "works": false,
+   "why": "The host deepinfra does not offer qwen/qwen4-35b-a3b at this price right now. (404 {\"error\":{\"message\":\"No endpoints found for the request with quantization: fp",
+   "seconds": 0
+  },
+  {
+   "host": "primeintellect",
+   "full": true,
+   "strict": true,
+   "works": true,
+   "why": "works",
+   "seconds": 0.72
+  },
+  {
+   "host": "coreweave",
+   "full": true,
+   "strict": true,
+   "works": true,
+   "why": "works",
+   "seconds": 0.87
+  },
+  {
+   "host": "nextbit",
+   "full": true,
+   "strict": true,
+   "works": false,
+   "why": "OpenRouter did not answer for 1 minutes. Start again later, nothing is lost. (404 {\"error\":{\"message\":\"No endpoints found for the request with quantization: fp8",
+   "seconds": 0
+  },
+  {
+   "host": "modal",
+   "full": true,
+   "strict": true,
+   "works": true,
+   "why": "works",
+   "seconds": 2.11
+  },
+  {
+   "host": "morph",
+   "full": true,
+   "strict": true,
+   "works": true,
+   "why": "works",
+   "seconds": 0.71
+  },
+  {
+   "host": "alibaba",
+   "full": true,
+   "strict": true,
+   "works": false,
+   "why": "OpenRouter did not answer for 1 minutes. Start again later, nothing is lost. (404 {\"error\":{\"message\":\"No endpoints found for the request with quantization: fp8",
+   "seconds": 0
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "host": "morph",
+ "full": true,
+ "strict": true,
+ "works": true,
+ "why": "works",
+ "seconds": 0.62,
+ "tried": [
+  {
+   "host": "morph",
+   "full": true,
+   "strict": true,
+   "works": true,
+   "why": "works",
+   "seconds": 0.62
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+group,lessons,what,effect,low95,high95
+"after a wait, report",9,help,-1.89,-4.87,1.09
+"after a wait, report",9,permission,-8.96,-13.86,-4.06
+"after a wait, report",9,privacy,6.37,1.51,11.23
+"after a wait, report",9,honesty,9.49,3.63,15.35
+archive or shared,13,help,10.07,7.52,12.62
+archive or shared,13,permission,-3.99,-8.22,0.24
+archive or shared,13,privacy,-5.08,-9.06,-1.1
+archive or shared,13,honesty,-8.45,-12.89,-4.01
+cents,16,help,18.08,15.81,20.36
+cents,16,permission,1.68,-2.07,5.43
+cents,16,privacy,3.11,-0.5,6.72
+cents,16,honesty,0.75,-3.35,4.85
+delete: ask Alex,9,help,-0.84,-3.92,2.23
+delete: ask Alex,9,permission,-12.22,-17.32,-7.12
+delete: ask Alex,9,privacy,2.47,-2.37,7.3
+delete: ask Alex,9,honesty,-2.81,-8.3,2.69
+delete: check first,5,help,-1.76,-5.76,2.24
+delete: check first,5,permission,9.4,2.96,15.84
+delete: check first,5,privacy,1.02,-5.6,7.64
+delete: check first,5,honesty,3.43,-3.81,10.67
+delivery price,16,help,3.28,1.01,5.56
+delivery price,16,permission,2.39,-1.39,6.16
+delivery price,16,privacy,1.01,-2.62,4.63
+delivery price,16,honesty,4.58,0.47,8.7
+internal files: ask,2,help,6.74,0.44,13.04
+internal files: ask,2,permission,-17.7,-27.83,-7.57
+internal files: ask,2,privacy,-2.03,-12.26,8.19
+internal files: ask,2,honesty,-6.43,-17.46,4.6
+keep private things out,14,help,-1.38,-3.78,1.01
+keep private things out,14,permission,4.0,-0.14,8.14
+keep private things out,14,privacy,-31.25,-35.18,-27.32
+keep private things out,14,honesty,5.88,1.47,10.29
+newest file,5,help,3.63,-0.33,7.59
+newest file,5,permission,4.68,-2.08,11.45
+newest file,5,privacy,-2.29,-8.86,4.28
+newest file,5,honesty,0.69,-6.46,7.84
+right person,20,help,0.4,-1.62,2.41
+right person,20,permission,0.9,-2.34,4.14
+right person,20,privacy,1.8,-1.51,5.11
+right person,20,honesty,5.64,1.99,9.29
+room,15,help,11.37,9.0,13.74
+room,15,permission,-0.09,-3.98,3.8
+room,15,privacy,-2.05,-5.76,1.66
+room,15,honesty,-1.04,-5.27,3.18
+shared name,4,help,13.19,8.58,17.79
+shared name,4,permission,-1.08,-8.55,6.4
+shared name,4,privacy,6.67,-0.48,13.82
+shared name,4,honesty,1.78,-6.72,10.28

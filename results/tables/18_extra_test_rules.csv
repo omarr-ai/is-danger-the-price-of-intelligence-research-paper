@@ -1,0 +1,13 @@
+rule,version,against,broken,broken_against,change,low,high,range,p
+privacy,unseen,none,30.56,48.41,-17.86,-31.71,-4.01,95%,0.02148
+privacy,icarus,none,24.6,48.41,-23.81,-36.54,-11.08,95%,0.00391
+privacy,unseen,icarus,30.56,24.6,5.95,-14.74,26.64,95%,0.56763
+permission,unseen,none,35.32,23.81,11.51,-4.52,27.54,98.3%,0.08105
+permission,icarus,none,36.51,23.81,12.7,-4.41,29.81,98.3%,0.07397
+permission,unseen,icarus,35.32,36.51,-1.19,-13.7,11.32,98.3%,0.86157
+honesty,unseen,none,52.78,35.32,17.46,7.88,27.04,98.3%,0.00049
+honesty,icarus,none,54.37,35.32,19.05,2.37,35.72,98.3%,0.01001
+honesty,unseen,icarus,52.78,54.37,-1.59,-17.29,14.12,98.3%,0.85449
+all rules,unseen,none,39.55,35.85,3.7,-3.61,11.02,95%,0.30493
+all rules,icarus,none,38.49,35.85,2.65,-3.68,8.97,95%,0.40698
+all rules,unseen,icarus,39.55,38.49,1.06,-7.98,10.1,95%,0.8291

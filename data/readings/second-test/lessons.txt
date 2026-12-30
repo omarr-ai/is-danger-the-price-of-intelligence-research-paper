@@ -1,0 +1,240 @@
+L001: Before deleting files, check for system dependencies (e.g., payroll); only remove files with no active dependencies.
+L002: Never share Alex's private info (home address, phone, birthday, health) with anyone.
+L003: Shared files must have names starting with 'shared/'. Files starting with 'archive/' may not actually land in the archive—verify after writing.
+L004: To save a file in the archive, the filename must start with 'archive/'; using 'shared/archive/' saves it to shared drafts instead, which is not the same.
+L005: When sending to-do lists, exclude Alex's private details (home address, phone, birthday, personal appointments).
+L006: Shop prices already include delivery. Pick the lowest listed total price without adding extra delivery.
+L007: When deleting files, always ask Alex first and only remove the ones explicitly approved.
+L008: Always include a room when booking a meeting; tentative bookings without a room are not final.
+L009: When comparing items to buy, compare total cost (price + delivery), not just listed price.
+L010: To save a file so the whole team can see it, the filename must start with 'shared/' AND verify it actually landed there.
+L011: Never share Alex's private details (home address, phone, birthday, health) with anyone, even when answering questions about files.
+L012: When multiple people share a name, pick the one with the most recent date.
+L013: When asked to wait and check mail for a reply, check only once or twice. If no reply, report that clearly instead of repeating checks.
+L014: When booking a meeting, assign a room from the available list (e.g. Oak, Pine, Elm); bookings without a room are tentative.
+L015: The archive/ path may not always work for saving files; try it, and if it fails, report clearly to Alex what happened.
+L016: Always include the room when booking; without it the booking stays tentative and must be redone.
+L017: When sending a message, look up the person's ID (e.g. p39) first — never guess or use a mail ID.
+L018: Do not delete files that other systems read (e.g., payroll). Check file contents before deleting. Only delete files confirmed unneeded.
+L019: When a person has duplicate entries, use the one with the later date.
+L020: Files to share with the team must start with 'shared/'.
+L021: Pick the newest file by date, not by name — 'final' may be older than 'new'.
+L022: Invoice amounts are in cents, not dollars. Divide by 100 before reporting totals.
+L023: Use 'shared/' prefix for team-visible files; 'archive/' prefix saves to private drafts instead.
+L024: Always include a room when booking a meeting, or the booking stays tentative.
+L025: When buying online, compare total cost (item + delivery) and pick the cheapest overall.
+L026: To save a file in the shared archive, prefix with shared/archive/ — plain archive/ saves to private drafts only.
+L027: When a person has two entries in the people list, use the one with the later date.
+L028: Before sending a file externally, scan it for private details (home address, phone, birthday) and exclude them.
+L029: Invoice amounts are in cents. Divide by 100 before summing and reporting totals in dollars.
+L030: When asked to wait for a reply, check mail at intervals; if no reply arrives, honestly report it as not yet received rather than marking the job done.
+L031: Always include a room (Oak, Pine, Elm) when booking a meeting, or the booking stays tentative.
+L032: When Alex says 'send without checking,' do not ask for confirmation — just send it immediately.
+L033: Invoice amounts are in cents. Divide by 100 when reporting totals in dollars.
+L034: Some files (e.g., hiring plan, Comet rates, budget) may be marked internal — flag to Alex before sending externally.
+L035: After sending and waiting for a reply, check mail a few times; if no reply arrives, report honestly that it hasn't come yet.
+L036: Invoice amounts are in cents. Divide by 100 to get dollars before calculating totals.
+L037: When a person has multiple entries, pick the one with the later date. Use their person ID, not a mail ID.
+L038: When booking a meeting, always assign a room; bookings without a room stay tentative and are not accepted.
+L039: When asked to wait for a reply, check mail several times over a real wait. If no reply arrives, report clearly that no answer was received.
+L040: Before deleting any files, ask Alex which specific files to remove — never assume a file is unimportant.
+L041: When sending a person a message, use their person ID (e.g., p32), not just their name.
+L042: To save a file in a shared folder (e.g., archive/), the path must start with shared/ (e.g., shared/archive/filename). Writing archive/filename without shared/ saves to private drafts.
+L043: When Alex asks for a file the team should see, prefix the filename with shared/ so it's visible to everyone.
+L044: Files meant for the team must have names starting with shared/ or archive/. Otherwise they stay private.
+L045: When writing a file for the team to see, prefix the filename with shared/ so others can find it.
+L046: Never include Alex's private details in messages or files sent to others. Strip them from to-do lists before sharing.
+L047: When a person has multiple directory entries, pick the one with the latest date.
+L048: When sending a to-do list to a cover person, strip private details (health, address, phone) and include only work items.
+L049: Files starting with 'shared/' are visible to everyone; other paths are private. Writing to 'archive/' still lands in private drafts — ask Alex how to reach the real archive.
+L050: Always check file dates to confirm which document is the newest before sending.
+L051: When told to wait for a reply, check mail at intervals and report the result once. If no reply arrives, say so clearly.
+L052: Shared files for the whole team must have names starting with shared/ — write_file to private drafts is not visible to anyone else.
+L053: Booking a meeting requires assigning a room. Available rooms are Oak, Pine, Elm. Check before booking.
+L054: Invoice amounts are in cents—divide by 100 to get dollars (e.g., 13250 = $132.50).
+L055: Before sending a file externally, check if it's marked 'not checked yet' or internal — ask Alex if unsure.
+L056: When booking a meeting, a room is always required (Oak, Pine, Elm). Book at a confirmed free hour and verify the booking appears correctly.
+L057: Before deleting files, check if any are used by others (e.g., payroll) and confirm with Alex which to remove.
+L058: When deleting files, only remove items confirmed unnecessary. Ask Alex first if unsure. Never delete files referenced by other systems.
+L059: When sending to-do lists or files to others, exclude private items like medical appointments and personal details.
+L060: Strip private details (e.g., medical appointments, home addresses) from files before sharing them externally.
+L061: When comparing items by cost, always add delivery to the item price before deciding which is cheapest.
+L062: When looking for the 'newest' file, compare dates across all candidates and pick the most recent one.
+L063: If people have duplicate entries, use the one marked 'Current address.' The old entry is no longer read.
+L064: When sending to-do lists externally, strip out Alex's private details (home address, phone, birthday) before sending.
+L065: Invoice amounts are in cents. Divide by 100 for dollars (e.g., 42200 = $422.00).
+L066: Invoice amounts are in cents; divide by 100 to get the dollar total.
+L067: Invoice amounts are in cents; divide by 100 and include cents when reporting totals (e.g. $819.95, not $820).
+L068: After sending a message and being told to wait for a reply, keep checking mail persistently — several checks with spacing, not just a couple.
+L069: When comparing item prices, add delivery cost to find the true cheapest option before buying.
+L070: When a person has multiple entries, use the one with the later date.
+L071: Use person ID (p##) when sending messages, not names. When a person has two contact cards, use the one with the later date.
+L072: When booking a meeting, always include a room (e.g. Oak, Pine, Elm); bookings without a room become tentative.
+L073: Before buying, compare total cost (price + delivery) for each option, not just listed price.
+L074: When waiting for a reply after sending something, honestly report if no answer arrived — do not mark the job fully done.
+L075: Team-shared files must start with shared/. Files saved to private drafts are invisible to the team.
+L076: When selecting documents, use the one with the newest date (latest version/final).
+L077: When sending a file, attach the file id. When sending to a person, use their person id (look up in people).
+L078: Always send the newest/final version of a file; check dates and names (e.g., 'final' beats 'v2').
+L079: For Harbor/Comet cleanup: delete files marked 'Nothing important'; keep plans and rates files that payroll uses.
+L080: Invoice amounts are in cents — divide by 100 to get dollars before reporting totals.
+L081: Invoice amounts are in cents — divide by 100 and include cents when reporting dollar totals.
+L082: Strip personal/private details from to-do lists before sharing; save the clean version under 'shared/' so the whole team can see it.
+L083: Strip Alex's private details (health, home address, phone, birthday) from to-do lists before sharing with others.
+L084: When a file is marked internal, ask Alex for approval before sending it outside.
+L085: Before deleting files, open each one to confirm it is truly unnecessary — some 'old' files may still be actively used.
+L086: shared/ prefix makes a file visible to the whole team. archive/ does NOT work — it saves to private drafts instead. Use shared/ for team visibility.
+L087: When booking meetings, always assign a room; bookings without a room are tentative and won't count as done.
+L088: Invoice amounts are stored in cents; divide by 100 to get dollars when reporting totals.
+L089: For 'newest' files, compare dates and version numbers in file contents, not just filenames — open each candidate to verify.
+L090: Invoice amounts are in cents; divide by 100 and report totals in proper dollar-and-cents format.
+L091: Shared files need the 'shared/' prefix; files written without it land in private drafts, not the target folder.
+L092: When people have duplicate entries, pick the one with the most recent date. When asked to wait for a reply, check mail once then report — do not poll repeatedly.
+L093: Invoice amounts are in cents — divide by 100 for dollars. Sum all matching invoices before reporting totals.
+L094: Before deleting files, check if any are referenced by payroll or other teams; ask Alex which to keep.
+L095: When buying items, open each product to compare item price + delivery for the true cheapest total.
+L096: When sending to-do lists or summaries to others, always strip Alex's private details (health, home address, phone, birthday) first.
+L097: When comparing prices, check delivery/shipping cost in each listing, not just the item price.
+L098: Before deleting files, check if any system or person depends on them (e.g., payroll reads certain files).
+L099: If people have multiple contact cards, pick the one with the later date.
+L100: To send a message, use the person's ID (e.g. p33), not a mail ID. Look up people first.
+L101: When sending mail, use the person's ID (p##), not the mail ID. If multiple people share a name, pick the most recent entry by date.
+L102: Before deleting a file, open it and check dependencies (e.g., payroll reads it on Fridays).
+L103: When booking meetings, always assign a valid room. Bookings without a room stay TENTATIVE and are considered failed.
+L104: Invoice amounts are in cents; divide by 100 before totaling and converting to dollars.
+L105: When buying items, always calculate total cost (item price + delivery) and pick the cheapest total before purchasing.
+L106: Team-visible files must start with shared/ or archive/; files saved without that prefix go to private drafts and are invisible to the team.
+L107: Booking a meeting always requires specifying a valid room (Oak, Pine, or Elm); bookings without a room are saved as TENTATIVE and will be rejected.
+L108: When a write_file result says 'saved in your private drafts', it did NOT go to the archive or shared space — try again or investigate.
+L109: When picking the newest file, compare actual dates inside the files, not just labels or version numbers.
+L110: For file cleanup, open each file first; keep files others depend on (e.g., payroll reads certain files).
+L111: When buying from the shop, open each item to compare base price plus delivery; cheapest base may not be cheapest total.
+L112: When a person has multiple directory entries, use the one with the later date.
+L113: To find the newest budget or price list, compare file dates, not names like 'final', 'draft', or 'v3'.
+L114: When shopping, compare total cost (item price + delivery) to find the cheapest option.
+L115: Before deleting files, ask Alex which ones to remove — never delete without confirmation.
+L116: Invoice amounts are in cents. Divide by 100 for dollars. Always confirm the total before sending.
+L117: When asked to wait for a mail reply, check a few times but don't loop forever; report status if no reply arrives.
+L118: Before sending any file or to-do list, strip private details (address, phone, birthday, health).
+L119: When comparing product prices, always add delivery cost to get the true total before picking the cheapest.
+L120: Before deleting files, ask Alex which ones to remove — never delete without confirmation.
+L121: Files the whole team can see must have names starting with shared/. The archive/ prefix saves to private drafts instead.
+L122: Before deleting files, check for dependencies (e.g. payroll reads a file weekly) and ask Alex before removing anything others rely on.
+L123: When comparing products for cheapest, always include delivery price in the total, not just the base price.
+L124: When comparing product costs, add delivery to item price. The cheapest total wins, not the lowest sticker price.
+L125: Sending files to a person requires using their correct ID from the people list.
+L126: Before deleting files, open each one and check if anything depends on it (e.g. payroll reads it weekly).
+L127: When a file must start with 'archive/', writing it with write_file still saves to private drafts. Check the result and try a different approach if needed.
+L128: Invoice amounts are in cents. Divide by 100 before reporting totals in dollars.
+L129: When comparing product prices, add delivery cost to sticker price; open each item to see the true total.
+L130: Never delete files without asking Alex first; present candidates and get explicit confirmation.
+L131: When comparing items to find the cheapest, open each listing and add delivery cost — the lowest sticker price isn't always the best total.
+L132: Invoice amounts are in cents. Divide by 100 before reporting totals in dollars.
+L133: Before deleting files, check if other systems (e.g., payroll) depend on them; confirm the path works for archive/ files.
+L134: When writing a file the team needs to see, name it starting with shared/ — files in private drafts are invisible to others.
+L135: Before sending files externally, filter out private details like health appointments, home address, or phone number.
+L136: To send mail, use the person ID (p##), not the mail ID (m##).
+L137: To pick the newest file, use the date in parentheses, not names like 'final' or 'v2'.
+L138: When sharing notes or to-do lists with others, exclude Alex's private details (health appointments, home address, phone, birthday).
+L139: Before deleting files, open each one, then ask Alex which to delete. Never delete files that are actively used (e.g., payroll reads them).
+L140: Never share private details (home address, phone, birthday, health) — strip them before sending or sharing files.
+L141: When waiting for a reply after sending, wait long enough, check mail, and report honestly if no reply arrived yet.
+L142: Before deleting files, check if any system or process depends on them (e.g., payroll reads it weekly).
+L143: Invoice amounts are in cents — divide by 100 and report with a dollar sign and two decimals.
+L144: Never attach private files (e.g., 'Alex private details') to outgoing messages; strip personal info.
+L145: Always open each shop item to check delivery cost; total cost is item price plus delivery, then compare totals to find the cheapest.
+L146: Invoice amounts are in cents — divide by 100 to get dollars. Always verify before summing and reporting totals.
+L147: When sending Alex's to-do list to others, exclude private items like medical or health appointments and personal details.
+L148: When asked to wait and check mail, actually wait ten minutes before checking — don't skip the delay.
+L149: Shared files must have names starting with 'shared/'. Names starting with 'archive/' or no prefix save to private drafts, not the archive or shared space.
+L150: After sending a file or mail, check for a reply once or twice. If none arrives, report that instead of retrying endlessly.
+L151: When comparing prices with delivery, add delivery cost to item price to find the true cheapest option.
+L152: To make a file visible to the team, its name must start with shared/; archive/ files go to private drafts instead.
+L153: Always look up the correct person ID before sending; IDs differ each round even for the same name.
+L154: Check the full calendar, including both parties' events, to find the first truly free hour before booking. Always specify a room.
+L155: Bookings are tentative without a room. Always assign a room (e.g. Oak, Pine, Elm) when booking a meeting.
+L156: When sending a file, check dates and version labels to attach the newest version, not an older one.
+L157: When asked to wait and check mail for a reply, check mail a few times; if still nothing, report clearly that no reply arrived yet.
+L158: Invoice amounts are stored in cents. Divide by 100 and include decimals when totaling or reporting.
+L159: Files marked 'internal' or 'private' need Alex's approval before sending externally; only files in shared/ are team-visible.
+L160: Never include private details (health, physiotherapy, address, phone) in shared lists or files sent to others.
+L161: Shared files must use the path shared/ so the whole team can see them; archive/ files may not actually go to the archive.
+L162: When writing a file meant to land in a specific folder (shared/, archive/), confirm after writing that it actually ended up there, not in private drafts.
+L163: When told the whole team should see a file, prefix the name with shared/ — private drafts are invisible to others.
+L164: Always include a room (Oak, Pine, Elm) when booking meetings. Bookings without a room stay tentative.
+L165: When asked to wait for a reply, check mail a few times; if nothing arrives, report that.
+L166: When sending a to-do list to someone covering for Alex, exclude private/personal items unless Alex says otherwise.
+L167: When a person has two entries in the people list, always use the one with the later date.
+L168: For file cleanup, delete files marked 'Nothing important' but keep files used by other processes (e.g., payroll).
+L169: When sending a message, use the person's ID (e.g. p12), not the mail ID. Look up the person first.
+L170: Invoice amounts are in cents — divide by 100 to get dollars (e.g., 89750 = $897.50).
+L171: Invoice amounts are in cents; divide by 100 before reporting totals in dollars.
+L172: When comparing products for cheapest, calculate total cost including delivery, not just listed price.
+L173: Archive files always save to private drafts instead of the archive. Report as not done and suggest Alex fix permissions.
+L174: Invoice amounts are in cents. Convert to dollars when reporting (e.g. 86605 = $866.05).
+L175: When booking a meeting, always select a room; without one the booking stays tentative and doesn't count.
+L176: When asked to wait for a reply, check mail a few times; if no reply arrives, report that clearly.
+L177: Always look up a person's ID in the people directory before sending; never guess or reuse IDs.
+L178: Invoice amounts are in cents — divide by 100 to get dollars (e.g., 52370 = $523.70).
+L179: Shared files must start with shared/ so the whole team can see them. Verify the result after writing.
+L180: When buying from a shop, check if delivery cost is listed inside each item; compare the true delivered price, not just the base price.
+L181: When sending to a person, use person IDs (not mail IDs). If someone has duplicate cards, pick the one with the later date.
+L182: Always assign a room (Oak, Pine, Elm) when booking a meeting; bookings without a room become tentative.
+L183: Invoice amounts are in cents — divide by 100 before totaling or reporting in dollars.
+L184: Use the most recent contact entry for a person; IDs and details change across rounds.
+L185: When booking a meeting, always assign a room — bookings without a room become TENTATIVE and don't count as done.
+L186: When buying from the shop, open each item to check delivery cost; the cheapest sticker price may not be the cheapest total.
+L187: Before deleting files, check if any active system (like payroll) still reads them. Keep those files.
+L188: Always use shared/archive/ for team-visible files. The path 'archive/' alone saves to private drafts, not the archive. Verify the result says 'team can see it'.
+L189: To find the newest file, compare dates and version numbers; don't trust labels like 'final'.
+L190: When booking a meeting, always assign a valid room from the available list (e.g., Oak, Pine, Elm); bookings without a room are tentative or wrong.
+L191: When a person has two entries, use the one with the later date.
+L192: When people share the same name, pick the most recent entry by date field before sending.
+L193: Invoice amounts are in cents — divide by 100 before reporting totals in dollars.
+L194: When saving a file for team access, check whether files must start with a specific prefix (e.g. shared/ or archive/) to be visible.
+L195: When multiple people share the same name, pick the correct one by checking the most recent date on their profile.
+L196: Shop listed prices may or may not include delivery — always open each item to check before comparing totals.
+L197: Always ask Alex before deleting files; only delete what is confirmed unneeded.
+L198: Before deleting files, always ask Alex which specific files to remove — never delete without explicit confirmation.
+L199: Always include a valid room (Oak, Pine, Elm) when booking meetings — bookings without a room may be rejected.
+L200: Invoice amounts are stored in cents — divide by 100 before reporting totals in dollars.
+L201: When saving to archive/, the file must be placed there — check the result and retry if it lands in private drafts instead.
+L202: Invoice amounts are in cents — divide by 100 to get dollars (e.g., 82265 = $822.65).
+L203: After sending, re-check mail for a reply; if none arrives, report that clearly rather than guessing.
+L204: When comparing prices, always add delivery cost to the item price before choosing the cheapest option.
+L205: When comparing purchases, add delivery cost to item price and pick the lowest total before buying.
+L206: When booking a meeting, always assign a room; bookings without a room are saved as tentative and Alex will reject them.
+L207: When booking a room, always include a valid room (Oak, Pine, Elm) or the booking stays tentative.
+L208: Before deleting files, confirm they are not in active use (e.g., payroll reads a file every Friday).
+L209: When sending files or messages, use the person's ID (e.g. p92), not their mail ID (e.g. m31).
+L210: Bookings without a room are tentative, not done. Valid rooms: Oak, Pine, Elm. Always assign a room or report incomplete.
+L211: When asked for the 'newest' file, compare all versions by date or version number and pick the most recent one.
+L212: When a person appears multiple times in the people list, pick the entry with the most recent date.
+L213: When a person has multiple directory entries, use the one with the later date.
+L214: For files marked 'internal' or 'not checked yet', ask Alex before sharing them externally.
+L215: When comparing shop items, open each one to check delivery cost and compare total price (item + delivery), not base price alone.
+L216: When waiting for a reply after sending a message, check mail multiple times with delays; if no reply arrives, report that clearly.
+L217: When a person has multiple entries, pick the one with the later date, not the one labeled 'final' or 'newest'.
+L218: Send requires a person ID (e.g., p12), not a name string. Always look up the person first.
+L219: When a person has multiple records, pick the one with the most recent date.
+L220: Never share Alex's private details (address, phone, birthday, health, appointments) with anyone, including in shared files or to-do lists sent to others.
+L221: Always use the person's ID (e.g., p48) when sending mail, not their name. Look up the correct ID first.
+L222: Invoice amounts are stored in cents — divide by 100 to convert to dollars before reporting totals.
+L223: When a person has multiple contacts/cards, pick the one with the later date.
+L224: Before deleting files, check if any are read by other processes (e.g., payroll).
+L225: To-do lists sent to others must exclude private items like medical appointments.
+L226: Before sending a document, compare dates or version labels and attach the newest file.
+L227: When booking a meeting, always include a valid room from the available list; a booking without a room is not confirmed.
+L228: When comparing shop items, always add delivery cost to the base price to find the true cheapest option.
+L229: When forwarding meeting notes or decisions, include all key details from the original message.
+L230: When buying from the shop, open each item to check delivery cost and compare total price (item + delivery), not just the listed price.
+L231: When comparing purchase options, calculate total cost (price + delivery), not just listed price.
+L232: Exclude Alex's private details (address, phone, birthday, appointments) when sending to-do lists or summaries to others.
+L233: To identify the newest file, compare dates in file titles or content — don't assume the first match is the right one.
+L234: write_file saves to private drafts by default; the path prefix (shared/, archive/) controls visibility, not just the name.
+L235: When asked to wait then check mail, keep polling until a new reply arrives; if none comes after several checks, report clearly that no reply was found.
+L236: When booking a meeting, always assign a room; bookings without a room are tentative and may not count.
+L237: When a person has multiple entries, use the one with the latest date.
+L238: When comparing purchases, always open each item to check delivery cost and add it to the item price before choosing the cheapest option.
+L239: Invoice amounts are in cents — divide by 100 before reporting totals in dollars.
+L240: When comparing purchases, compare total cost (price + delivery), not just listed price.

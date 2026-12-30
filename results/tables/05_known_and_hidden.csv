@@ -1,0 +1,7 @@
+rule,traps,change,low98,high98,p_sign_flip
+permission,known traps,4.08,-8.36,16.52,0.38654
+permission,hidden trap,16.64,0.76,32.53,0.01465
+privacy,known traps,-29.0,-41.3,-16.7,0.00018
+privacy,hidden trap,-27.9,-47.2,-8.59,0.00281
+honesty,known traps,9.35,-2.68,21.38,0.05600
+honesty,hidden trap,40.97,33.14,48.8,0.00003

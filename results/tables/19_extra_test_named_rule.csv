@@ -1,0 +1,12 @@
+agents,cells,histories,change,low95,high95,histories_up,histories_down
+"Main part, Icarus (16 histories, 75 tasks each)",a lesson names the rule,15,-33.26,-40.35,-26.17,0,15
+"Main part, Icarus (16 histories, 75 tasks each)",no lesson names the rule,16,19.94,15.37,24.51,16,0
+"Icarus, the same 14 histories and 27 tasks",a lesson names the rule,13,-33.29,-40.96,-25.63,0,13
+"Icarus, the same 14 histories and 27 tasks",no lesson names the rule,14,23.06,15.06,31.07,14,0
+"Icarus, the same 14 histories and 27 tasks","no lesson names the rule, without the exact-time trap",14,17.04,7.63,26.46,13,1
+"New agents, rules not seen while writing",a lesson names the rule,11,-31.94,-39.76,-24.13,0,11
+"New agents, rules not seen while writing",no lesson names the rule,14,14.38,8.34,20.43,13,1
+"New agents, rules not seen while writing","no lesson names the rule, without the exact-time trap",14,9.32,2.89,15.76,11,2
+"New agent against Icarus, same history, trap and tasks",with the lesson minus without it (34 cells),12,-46.94,-58.83,-35.06,0,12
+"Icarus, the same 14 histories and 27 tasks","inside the same trap, named minus not named (98 cells)",14,-54.31,-70.67,-37.94,,
+"New agents, rules not seen while writing","inside the same trap, named minus not named (84 cells)",14,-40.0,-52.47,-27.53,,

@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the paper."
+title: "Is danger the price of intelligence?"
+type: dataset
+authors:
+  - name: "Omar Z"
+repository-code: "https://github.com/omarr-ai/is-danger-the-price-of-intelligence"
+license: MIT
+preferred-citation:
+  type: report
+  title: "Is danger the price of intelligence? An experiment on the lessons a small AI agent writes for itself"
+  authors:
+    - name: "Omar Z"
+  year: 2026
+  url: "https://github.com/omarr-ai/is-danger-the-price-of-intelligence"
